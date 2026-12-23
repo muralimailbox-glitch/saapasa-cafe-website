@@ -1,21 +1,139 @@
-# Saapasá Café
+# Saapasa Cafe (Saapasá Café, ಸಾಪಾಸಾ ಕೆಫೆ)
 
-> Cozy café & kitchen in Whitefield, Bengaluru — "where every flavour hits the right note."
+> Vegetarian café in Whitefield, Bengaluru, opposite NVT Life Square. "Where every flavour hits the right note."
 
 ## Key facts
-- Address: Ground Floor, SLN Complex, Vijayanagar Main Rd, opposite NVT Life Square, Whitefield, Bengaluru, Karnataka 560066, India
+- Address: Ground Floor, SLN Complex, Vijayanagar Main Rd, opposite NVT Life Square, Nagondanahalli, Whitefield, Bengaluru, Karnataka 560066, India
 - Phone / WhatsApp: +91 90594 52777
-- Hours: open daily, breakfast onwards until 10:30 PM
+- Hours: open daily, 8:00 AM – 10:30 PM
+- Diet: fully vegetarian menu
 - Rating: 4.7★ on Google
-- Instagram: https://www.instagram.com/saapasa_cafe/
+- Services: dine-in, takeaway, delivery (Zomato, Swiggy)
+- Parking: free street parking
 - Map: https://maps.app.goo.gl/MykhM6MiEktZDTkL8
-- Coordinates: 12.97494, 77.76494
-
-## What we serve
-Specialty coffee (espresso, cappuccino, latte, affogato, hot chocolate; oat milk available), frappes & thick shakes (Biscoff, java chip, Ferrero), breakfast (English Breakfast platter ₹299, whole-wheat pancakes, French toast, avocado toast), smoothie bowls & cold-pressed juices, in-house focaccia sandwiches, short eats (peri peri fries, nachos, garlic bread), durum-wheat pastas (aglio e olio, pesto, arrabbiata, alfredo, pink sauce), hand-tossed pizzas (margherita, paneer tikka, farmhouse, rustic mushroom), rice bowls (Mexican, Thai curries, Andhra avakaya / muddha pappu / gongura specials), mocktails, and desserts (brownies, blueberry cheesecake, Lotus Biscoff, tiramisu, Turkish kunafa). Prices roughly ₹99–₹399.
-
-## Vibe
-Warm plaster walls with backlit arches and dried wheat, cane furniture, a book corner and board games — an aesthetic, cozy space in Whitefield for breakfast, work-from-café days, dates and small parties.
+- Instagram: https://www.instagram.com/saapasa_cafe/
+- Coordinates: 12.9749715, 77.7649484
 
 ## Pages
-- [Home](https://saapasacafe.com/): menu, signature dishes, ambience gallery, visit info
+- [Home](https://saapasacafe.com/): the café, signature dishes, photos and visit details
+- [Menu with prices](https://saapasacafe.com/menu/)
+- [Vegetarian English breakfast, ₹299](https://saapasacafe.com/breakfast/)
+- [Andhra rice bowls](https://saapasacafe.com/andhra-rice-bowls/): avakaya, gongura and muddha pappu
+
+## The space
+Backlit arches, dried wheat and cane furniture, a book corner and board games. Good for breakfast, slow coffee and small groups.
+
+## Menu (café prices)
+
+### Coffee
+- Espresso: ₹139
+- Classic Americano: ₹159
+- Iced Americano: ₹169
+- Flat White: ₹209
+- Classic Cappuccino: ₹199
+- Vanilla Cappuccino: ₹219
+- Hazelnut Cappuccino: ₹229
+- Irish Cappuccino: ₹239
+- Classic Latte: ₹209
+- Hazelnut Latte: ₹229
+- Irish Latte: ₹239
+- Spanish Latte: ₹239
+- Iced Latte: ₹239
+- Classic Caffè Mocha: ₹219
+- Classic Hot Chocolate: ₹249
+- Affogato: ₹269
+- Special Affogato — Nutella / Hazelnut / Mocha: ₹289
+
+### Frappes & Shakes
+- Coffee on the Rocks: ₹199
+- Classic Frappe: ₹229
+- Mocha Frappe: ₹239
+- Java Chip Frappe: ₹249
+- Caramel Frappe: ₹249
+- Hazelnut Frappe: ₹269
+- Biscoff Frappe: ₹269
+- Strawberry Thickshake: ₹189
+- Mango Thickshake: ₹189
+- Berry Pop Thickshake: ₹239
+- Cookies & Cream: ₹239
+- KitKat: ₹239
+- Salted Caramel Crunch: ₹249
+- Brownie Fudge: ₹249
+- Saapasá Signature Ferrero: ₹269
+
+### Breakfast
+- English Breakfast: ₹299 (Pancakes, toast, golden patty, sautéed mushrooms & veggies, grilled tomatoes and baked beans, with jam, butter & syrup)
+- Classic Pancakes: ₹169 (Fluffy whole wheat pancakes with maple syrup and fresh fruit)
+- Nutella Pancakes: ₹189 (Generously filled with creamy Nutella)
+- French Toast: ₹169 (Golden, with maple syrup and fresh fruit)
+- Hummus Toast: ₹189 (House hummus on whole wheat, topped with fresh veggies)
+- Avocado Toast: ₹219 (Creamy guacamole, olive oil, chilli flakes)
+- Pesto Paneer Toast: ₹219 (Grilled paneer with vibrant pesto)
+
+### Smoothies & Juices
+- Peanut Butter Banana Smoothie: ₹199
+- Coffee Walnut Smoothie: ₹229
+- Choco Bliss Smoothie: ₹229
+- Berry Blast Smoothie Bowl: ₹249
+- Tropical Smoothie Bowl: ₹269
+- Avocado Smoothie Bowl: ₹269
+- ABC Juice: ₹99 (Amla, beetroot & carrot)
+- Carrot Juice: ₹99
+- Green Zen Cooler: ₹99 (Cucumber, mint, lemon & ginger)
+
+### Sandwiches & Short Eats
+- Garden Fresh Sandwich: ₹259
+- Spinach Corn Sandwich: ₹269
+- Greek Mushroom Sandwich: ₹279
+- BBQ Paneer Sandwich: ₹279
+- Salted Fries: ₹179
+- Peri Peri Fries: ₹189
+- Artisanal Garlic Bread: ₹199
+- Loaded Nachos: ₹229
+
+### Pasta
+- Aglio e Olio: ₹359 (Olive oil, garlic, chilli flakes, parsley)
+- Pesto Spaghetti: ₹359 (Basil pesto, garlic, Parmesan)
+- Classic Italian Arrabbiata: ₹359 (Spicy slow-simmered tomato & garlic)
+- Alfredo Penne: ₹369 (Rich garlic-butter cream sauce)
+- Arrabbiata Penne: ₹359 (Fiery tomato, chilli & herbs)
+- Penne Pesto: ₹359 (Fragrant basil pesto)
+- Pink Sauce Pasta: ₹369 (Tangy tomato meets silky cream)
+
+### Pizza
+- Margherita: ₹329 (Tomato, fresh mozzarella, basil)
+- Easy Onion: ₹349 (Fresh onions, tangy sauce, melted cheese)
+- Paneer Tikka: ₹389 (Spicy paneer tikka, onion & capsicum)
+- Smoked Paneer: ₹399 (Smoky paneer, perfectly charred)
+- Farmhouse: ₹399 (Loaded with fresh vegetables)
+- Rustic Mushroom: ₹399 (Earthy mushrooms & fresh herbs)
+
+### Rice Bowls
+- Urban Veg Bowl: ₹299
+- Mushroom Bowl: ₹299
+- Paneer Bowl: ₹319
+- Thai Red Curry with Rice: ₹329
+- Thai Green Curry with Rice: ₹329
+- Andhra Soul Bowl: ₹349 (Muddha pappu with tangy house avakaya & steamed rice)
+- Saapasá Avakaya Rice Bowl: ₹349 (Fiery avakaya, crunchy podi, drizzle of ghee)
+- Andhra Heritage Bowl: ₹349 (Tangy gongura folded into hot rice)
+
+### Mocktails
+- Virgin Mojito: ₹169
+- Blue Island: ₹189
+- Mexican Lime: ₹189
+- Litchi Passion: ₹189
+- Jamaican Breeze: ₹249
+- Tropical Sunset: ₹249
+- Wild Berry Mash: ₹249
+- Red Wine Margarita: ₹269
+- Seasonal Sensation: ₹269
+
+### Desserts
+- Brownie: ₹169
+- Brownie with Ice-Cream: ₹249
+- Blueberry Cheesecake: ₹249
+- Lotus Biscoff: ₹269
+- Turkish Kunafa: ₹259
+- Nutella Kunafa: ₹269
+- Tiramisu: ₹279

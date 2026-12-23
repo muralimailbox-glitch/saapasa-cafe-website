@@ -5,18 +5,18 @@ Official website for **Saapasá Café**, Whitefield, Bengaluru — *where every 
 Built by [SnapSiteBuild.com](https://www.snapsitebuild.com).
 
 ## Structure
-- `index.html` — main site (Design 1: warm glow)
-- `design2.html` — alternate dark "Night Ritual" design
-- `assets/` — optimized WebP photos, transparent dish cutouts, GSAP, storefront reel
-- `sitemap.xml`, `robots.txt`, `llms.txt` — SEO & AI-SEO files
+- `index.html`: main site. The `<!-- build:x -->` blocks are filled by the generator; edit everything else by hand.
+- `menu/`, `breakfast/`, `andhra-rice-bowls/`: generated landing pages. Don't edit them directly.
+- `tools/build.py` + `tools/menu.json`: the single source for name, address, phone, hours, dishes, prices, schema, sitemap and llms.txt.
+- `design2.html`: alternate "Night Ritual" design, kept out of search with `noindex`.
+- `assets/`: photos, dish cutouts, fonts, icons, social images, GSAP.
 
-## Deploying
-Static site on Netlify — no build step. `netlify.toml` sets an empty build command and publishes the repo root. In Netlify: Site configuration → Build & deploy → link this GitHub repo, branch `master`; every push then deploys automatically.
+## Changing a price, dish, phone number or opening hours
+1. Edit `tools/menu.json` (dishes, prices) or `BUSINESS` in `tools/build.py` (phone, hours, address).
+2. Run `python3 tools/build.py` (needs Python 3 and Pillow).
+3. Commit and push to `master`. Netlify deploys automatically.
+4. If phone, hours or address changed, update Google Business Profile, Zomato, Swiggy and Justdial to match.
 
-## SEO checklist for the team
-1. Live domain is `https://saapasacafe.com` (canonical). `netlify.toml` 301-redirects www and sapasacafe.com to it. Hosted on Netlify; DNS via Netlify nameservers set at GoDaddy.
-2. Verify the property in Google Search Console and submit `sitemap.xml`.
-3. Link the site from the Google Business Profile (maps listing) and Instagram bio.
-4. Structured data included: `Restaurant` (address, geo, hours, menu sections, 4.7★ aggregate rating), `WebSite`, `FAQPage`. Validate at https://search.google.com/test/rich-results after domain swap.
-5. Confirm the exact opening hour (schema currently assumes 09:00; closing 22:30 per Google).
-6. Local keywords targeted: cafe in Whitefield, cafe near NVT Life Square, pizza/pasta Whitefield, Andhra avakaya rice bowl Bengaluru, aesthetic cozy cafe Whitefield, breakfast cafe Whitefield.
+## Notes
+- Canonical domain: `https://saapasacafe.com`. `netlify.toml` redirects www and sapasacafe.com to it.
+- No `aggregateRating` in the schema on purpose: Google does not allow a business to mark up its own rating or copy ratings from another site.

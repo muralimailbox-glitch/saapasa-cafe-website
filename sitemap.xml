@@ -1,19 +1,25 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
-        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://saapasacafe.com/</loc>
     <lastmod>2026-12-24</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>1.0</priority>
-    <image:image><image:loc>https://saapasacafe.com/assets/photos/exterior-day.webp</image:loc><image:title>Saapasa Cafe Whitefield storefront</image:title></image:image>
-    <image:image><image:loc>https://saapasacafe.com/assets/photos/arches-wall.webp</image:loc><image:title>Saapasa Cafe interior — backlit arches with dried wheat</image:title></image:image>
-    <image:image><image:loc>https://saapasacafe.com/assets/photos/exterior-night.webp</image:loc><image:title>Saapasa Cafe Whitefield at night</image:title></image:image>
+    <image:image><image:loc>https://saapasacafe.com/assets/social/saapasa-cafe-whitefield-og.jpg</image:loc></image:image>
+    <image:image><image:loc>https://saapasacafe.com/assets/social/saapasa-cafe-whitefield-1x1.jpg</image:loc></image:image>
+    <image:image><image:loc>https://saapasacafe.com/assets/social/saapasa-cafe-whitefield-4x3.jpg</image:loc></image:image>
   </url>
   <url>
-    <loc>https://saapasacafe.com/design2.html</loc>
+    <loc>https://saapasacafe.com/menu/</loc>
     <lastmod>2026-12-24</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.3</priority>
+    <image:image><image:loc>https://saapasacafe.com/assets/social/menu-og.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://saapasacafe.com/breakfast/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <image:image><image:loc>https://saapasacafe.com/assets/social/english-breakfast-og.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://saapasacafe.com/andhra-rice-bowls/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <image:image><image:loc>https://saapasacafe.com/assets/social/andhra-rice-bowls-og.jpg</image:loc></image:image>
   </url>
 </urlset>

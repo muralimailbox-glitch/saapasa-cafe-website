@@ -1,0 +1,610 @@
+{
+ "signatures": [
+  {
+   "img": "assets/cutouts/saapasa-avakaya.webp",
+   "name": "Saapasá Avakaya Rice Bowl",
+   "price": "₹349",
+   "desc": "Fluffy steamed rice tossed in fiery homemade avakaya and crunchy podi, finished with a drizzle of ghee. Pure comfort in a bowl."
+  },
+  {
+   "img": "assets/cutouts/margherita-pizza.webp",
+   "name": "Margherita, Hand-Tossed",
+   "price": "₹329",
+   "desc": "Tangy tomato sauce, fresh mozzarella and basil on our hand-tossed base — simple, fresh, timeless."
+  },
+  {
+   "img": "assets/cutouts/pesto-spaghetti.webp",
+   "name": "Pesto Spaghetti",
+   "price": "₹359",
+   "desc": "Italian spaghetti tossed in basil pesto with garlic, olive oil and Parmesan — nutty, vibrant, green."
+  },
+  {
+   "img": "assets/cutouts/bbq-paneer-sandwich.webp",
+   "name": "BBQ Paneer Focaccia",
+   "price": "₹279",
+   "desc": "Smoky BBQ paneer stacked in our freshly baked in-house focaccia, with peri peri fries on the side."
+  },
+  {
+   "img": "assets/cutouts/brownie.webp",
+   "name": "Warm Chocolate Brownie",
+   "price": "₹169",
+   "desc": "Dense, fudgy and baked in-house — add a scoop of ice-cream and call it the closing note."
+  }
+ ],
+ "menu": [
+  {
+   "tab": "Coffee",
+   "art": "assets/cutouts/latte.webp",
+   "cap": "Slow-brewed, softly lit",
+   "groups": [
+    {
+     "g": "Coffee Classics",
+     "items": [
+      [
+       "Espresso",
+       139
+      ],
+      [
+       "Classic Americano",
+       159
+      ],
+      [
+       "Iced Americano",
+       169
+      ],
+      [
+       "Flat White",
+       209
+      ]
+     ]
+    },
+    {
+     "g": "Cappuccino",
+     "items": [
+      [
+       "Classic Cappuccino",
+       199
+      ],
+      [
+       "Vanilla Cappuccino",
+       219
+      ],
+      [
+       "Hazelnut Cappuccino",
+       229
+      ],
+      [
+       "Irish Cappuccino",
+       239
+      ]
+     ]
+    },
+    {
+     "g": "Latte",
+     "items": [
+      [
+       "Classic Latte",
+       209
+      ],
+      [
+       "Hazelnut Latte",
+       229
+      ],
+      [
+       "Irish Latte",
+       239
+      ],
+      [
+       "Spanish Latte",
+       239
+      ],
+      [
+       "Iced Latte",
+       239
+      ],
+      [
+       "Classic Caffè Mocha",
+       219
+      ]
+     ]
+    },
+    {
+     "g": "Saapasá Signature",
+     "items": [
+      [
+       "Classic Hot Chocolate",
+       249
+      ],
+      [
+       "Affogato",
+       269
+      ],
+      [
+       "Special Affogato — Nutella / Hazelnut / Mocha",
+       289
+      ]
+     ]
+    }
+   ],
+   "fine": "Also available in oat milk · +₹40"
+  },
+  {
+   "tab": "Frappes & Shakes",
+   "art": "assets/panels/biscoff.webp",
+   "cap": "Cold, creamy, loud",
+   "groups": [
+    {
+     "g": "Frappes & Cold Coffees",
+     "items": [
+      [
+       "Coffee on the Rocks",
+       199
+      ],
+      [
+       "Classic Frappe",
+       229
+      ],
+      [
+       "Mocha Frappe",
+       239
+      ],
+      [
+       "Java Chip Frappe",
+       249
+      ],
+      [
+       "Caramel Frappe",
+       249
+      ],
+      [
+       "Hazelnut Frappe",
+       269
+      ],
+      [
+       "Biscoff Frappe",
+       269
+      ]
+     ]
+    },
+    {
+     "g": "Thick Shakes",
+     "items": [
+      [
+       "Strawberry Thickshake",
+       189
+      ],
+      [
+       "Mango Thickshake",
+       189
+      ],
+      [
+       "Berry Pop Thickshake",
+       239
+      ],
+      [
+       "Cookies & Cream",
+       239
+      ],
+      [
+       "KitKat",
+       239
+      ],
+      [
+       "Salted Caramel Crunch",
+       249
+      ],
+      [
+       "Brownie Fudge",
+       249
+      ],
+      [
+       "Saapasá Signature Ferrero",
+       269
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "tab": "Breakfast",
+   "art": "assets/cutouts/english-breakfast.webp",
+   "cap": "Whole wheat, honest mornings",
+   "groups": [
+    {
+     "g": "The Full Plate",
+     "items": [
+      [
+       "English Breakfast",
+       299,
+       "Pancakes, toast, golden patty, sautéed mushrooms & veggies, grilled tomatoes and baked beans, with jam, butter & syrup"
+      ]
+     ]
+    },
+    {
+     "g": "Pancakes",
+     "items": [
+      [
+       "Classic Pancakes",
+       169,
+       "Fluffy whole wheat pancakes with maple syrup and fresh fruit"
+      ],
+      [
+       "Nutella Pancakes",
+       189,
+       "Generously filled with creamy Nutella"
+      ]
+     ]
+    },
+    {
+     "g": "Healthy Toasts",
+     "items": [
+      [
+       "French Toast",
+       169,
+       "Golden, with maple syrup and fresh fruit"
+      ],
+      [
+       "Hummus Toast",
+       189,
+       "House hummus on whole wheat, topped with fresh veggies"
+      ],
+      [
+       "Avocado Toast",
+       219,
+       "Creamy guacamole, olive oil, chilli flakes"
+      ],
+      [
+       "Pesto Paneer Toast",
+       219,
+       "Grilled paneer with vibrant pesto"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "tab": "Smoothies & Juices",
+   "art": "assets/cutouts/smoothie-bowl.webp",
+   "cap": "Nourishment, elevated",
+   "groups": [
+    {
+     "g": "Smoothies & Bowls",
+     "items": [
+      [
+       "Peanut Butter Banana Smoothie",
+       199
+      ],
+      [
+       "Coffee Walnut Smoothie",
+       229
+      ],
+      [
+       "Choco Bliss Smoothie",
+       229
+      ],
+      [
+       "Berry Blast Smoothie Bowl",
+       249
+      ],
+      [
+       "Tropical Smoothie Bowl",
+       269
+      ],
+      [
+       "Avocado Smoothie Bowl",
+       269
+      ]
+     ]
+    },
+    {
+     "g": "Cold-Pressed Juices",
+     "items": [
+      [
+       "ABC Juice",
+       99,
+       "Amla, beetroot & carrot"
+      ],
+      [
+       "Carrot Juice",
+       99
+      ],
+      [
+       "Green Zen Cooler",
+       99,
+       "Cucumber, mint, lemon & ginger"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "tab": "Sandwiches & Short Eats",
+   "art": "assets/cutouts/bbq-paneer-sandwich.webp",
+   "cap": "On in-house focaccia",
+   "groups": [
+    {
+     "g": "Focaccia Sandwiches",
+     "items": [
+      [
+       "Garden Fresh Sandwich",
+       259
+      ],
+      [
+       "Spinach Corn Sandwich",
+       269
+      ],
+      [
+       "Greek Mushroom Sandwich",
+       279
+      ],
+      [
+       "BBQ Paneer Sandwich",
+       279
+      ]
+     ]
+    },
+    {
+     "g": "Short Eats",
+     "items": [
+      [
+       "Salted Fries",
+       179
+      ],
+      [
+       "Peri Peri Fries",
+       189
+      ],
+      [
+       "Artisanal Garlic Bread",
+       199
+      ],
+      [
+       "Loaded Nachos",
+       229
+      ]
+     ]
+    }
+   ],
+   "fine": "Sandwiches also available in whole wheat · +₹30"
+  },
+  {
+   "tab": "Pasta",
+   "art": "assets/cutouts/alfredo-penne.webp",
+   "cap": "Durum wheat, cooked to the bite",
+   "groups": [
+    {
+     "g": "Spaghetti",
+     "items": [
+      [
+       "Aglio e Olio",
+       359,
+       "Olive oil, garlic, chilli flakes, parsley"
+      ],
+      [
+       "Pesto Spaghetti",
+       359,
+       "Basil pesto, garlic, Parmesan"
+      ],
+      [
+       "Classic Italian Arrabbiata",
+       359,
+       "Spicy slow-simmered tomato & garlic"
+      ]
+     ]
+    },
+    {
+     "g": "Penne",
+     "items": [
+      [
+       "Alfredo Penne",
+       369,
+       "Rich garlic-butter cream sauce"
+      ],
+      [
+       "Arrabbiata Penne",
+       359,
+       "Fiery tomato, chilli & herbs"
+      ],
+      [
+       "Penne Pesto",
+       359,
+       "Fragrant basil pesto"
+      ],
+      [
+       "Pink Sauce Pasta",
+       369,
+       "Tangy tomato meets silky cream"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "tab": "Pizza",
+   "art": "assets/cutouts/farmhouse-pizza.webp",
+   "cap": "Freshly hand-tossed",
+   "groups": [
+    {
+     "g": "Hand-Tossed Pizzas",
+     "items": [
+      [
+       "Margherita",
+       329,
+       "Tomato, fresh mozzarella, basil"
+      ],
+      [
+       "Easy Onion",
+       349,
+       "Fresh onions, tangy sauce, melted cheese"
+      ],
+      [
+       "Paneer Tikka",
+       389,
+       "Spicy paneer tikka, onion & capsicum"
+      ],
+      [
+       "Smoked Paneer",
+       399,
+       "Smoky paneer, perfectly charred"
+      ],
+      [
+       "Farmhouse",
+       399,
+       "Loaded with fresh vegetables"
+      ],
+      [
+       "Rustic Mushroom",
+       399,
+       "Earthy mushrooms & fresh herbs"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "tab": "Rice Bowls",
+   "art": "assets/cutouts/paneer-mexican-bowl.webp",
+   "cap": "From Mexico to Andhra",
+   "groups": [
+    {
+     "g": "Mexican Rice Bowls",
+     "items": [
+      [
+       "Urban Veg Bowl",
+       299
+      ],
+      [
+       "Mushroom Bowl",
+       299
+      ],
+      [
+       "Paneer Bowl",
+       319
+      ]
+     ]
+    },
+    {
+     "g": "Thai Combos",
+     "items": [
+      [
+       "Thai Red Curry with Rice",
+       329
+      ],
+      [
+       "Thai Green Curry with Rice",
+       329
+      ]
+     ]
+    },
+    {
+     "g": "Chef’s Fusion Specials",
+     "items": [
+      [
+       "Andhra Soul Bowl",
+       349,
+       "Muddha pappu with tangy house avakaya & steamed rice"
+      ],
+      [
+       "Saapasá Avakaya Rice Bowl",
+       349,
+       "Fiery avakaya, crunchy podi, drizzle of ghee"
+      ],
+      [
+       "Andhra Heritage Bowl",
+       349,
+       "Tangy gongura folded into hot rice"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "tab": "Mocktails",
+   "art": "assets/panels/mocktail.webp",
+   "cap": "Cold notes, high spirits",
+   "groups": [
+    {
+     "g": "Mocktails",
+     "items": [
+      [
+       "Virgin Mojito",
+       169
+      ],
+      [
+       "Blue Island",
+       189
+      ],
+      [
+       "Mexican Lime",
+       189
+      ],
+      [
+       "Litchi Passion",
+       189
+      ],
+      [
+       "Jamaican Breeze",
+       249
+      ],
+      [
+       "Tropical Sunset",
+       249
+      ],
+      [
+       "Wild Berry Mash",
+       249
+      ],
+      [
+       "Red Wine Margarita",
+       269
+      ],
+      [
+       "Seasonal Sensation",
+       269
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "tab": "Desserts",
+   "art": "assets/cutouts/brownie.webp",
+   "cap": "The closing note",
+   "groups": [
+    {
+     "g": "Desserts Bar",
+     "items": [
+      [
+       "Brownie",
+       169
+      ],
+      [
+       "Brownie with Ice-Cream",
+       249
+      ],
+      [
+       "Blueberry Cheesecake",
+       249
+      ],
+      [
+       "Lotus Biscoff",
+       269
+      ],
+      [
+       "Turkish Kunafa",
+       259
+      ],
+      [
+       "Nutella Kunafa",
+       269
+      ],
+      [
+       "Tiramisu",
+       279
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}
