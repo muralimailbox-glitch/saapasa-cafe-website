@@ -7,19 +7,4 @@
     <image:image><image:loc>https://saapasacafe.com/assets/social/saapasa-cafe-whitefield-1x1.jpg</image:loc></image:image>
     <image:image><image:loc>https://saapasacafe.com/assets/social/saapasa-cafe-whitefield-4x3.jpg</image:loc></image:image>
   </url>
-  <url>
-    <loc>https://saapasacafe.com/menu/</loc>
-    <lastmod>2026-12-24</lastmod>
-    <image:image><image:loc>https://saapasacafe.com/assets/social/menu-og.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://saapasacafe.com/breakfast/</loc>
-    <lastmod>2026-12-24</lastmod>
-    <image:image><image:loc>https://saapasacafe.com/assets/social/english-breakfast-og.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://saapasacafe.com/andhra-rice-bowls/</loc>
-    <lastmod>2026-12-24</lastmod>
-    <image:image><image:loc>https://saapasacafe.com/assets/social/andhra-rice-bowls-og.jpg</image:loc></image:image>
-  </url>
 </urlset>
